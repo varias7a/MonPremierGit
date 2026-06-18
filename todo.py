@@ -5,6 +5,8 @@ while True:
     print("1. Ajouter une tâche")
     print("2. Afficher les tâches")
     print("3. Quitter")
+    # ajout ligne pour modification
+    print("4. Supprimer une tâche")
 
     choix = input("Choix : ")
 
